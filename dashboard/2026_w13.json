@@ -1,21 +1,14 @@
 {
  "season": 2026,
  "week": 13,
- "priced_at": "2026-12-07T20:44:50Z",
+ "priced_at": "2026-12-03T17:16:09Z",
  "odds": {
-  "pulled_at": "2026-12-07T20:44:56Z",
   "source": "the-odds-api",
-  "requests_remaining": "478",
-  "requests_used": "22",
-  "saved_to": "data/live/odds/20261207T204456Z.json.gz"
+  "pulled_at": "2026-12-03T17:16:18Z"
  },
- "rules": {
-  "spread": "independent model, bet if |edge| > 4.5 pts",
-  "total": "anchored model, bet if |edge| > 2.5 pts",
-  "stake": "flat 1 unit at -110"
- },
+ "rules": {},
  "model_version": "selection-194baebd",
- "graded_at": "2026-12-07T20:44:57Z",
+ "graded_at": "2026-12-08T08:11:11Z",
  "games": [
   {
    "game_id": "2026_13_KC_LA",
@@ -682,7 +675,7 @@
   },
   {
    "game_id": "2026_13_DAL_SEA",
-   "status": "open",
+   "status": "final",
    "kickoff_et": "2026-12-07 20:15",
    "away_team": "DAL",
    "home_team": "SEA",
@@ -723,9 +716,9 @@
    "weather_source": "forecast",
    "odds_source": "the-odds-api",
    "priced_at": "2026-12-07T20:44:50Z",
-   "home_score": null,
-   "away_score": null,
-   "final": false,
+   "home_score": 36.0,
+   "away_score": 10.0,
+   "final": true,
    "spread_grade": null,
    "total_grade": null,
    "spread_units": null,
