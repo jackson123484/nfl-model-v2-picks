@@ -1,21 +1,14 @@
 {
  "season": 2026,
  "week": 14,
- "priced_at": "2026-12-14T10:44:41Z",
+ "priced_at": "2026-12-11T00:05:15Z",
  "odds": {
-  "pulled_at": "2026-12-14T10:44:49Z",
   "source": "the-odds-api",
-  "requests_remaining": "458",
-  "requests_used": "42",
-  "saved_to": "data/live/odds/20261214T104449Z.json.gz"
+  "pulled_at": "2026-12-11T00:05:21Z"
  },
- "rules": {
-  "spread": "independent model, bet if |edge| > 4.5 pts",
-  "total": "anchored model, bet if |edge| > 2.5 pts",
-  "stake": "flat 1 unit at -110"
- },
+ "rules": {},
  "model_version": "selection-194baebd",
- "graded_at": "2026-12-14T10:44:51Z",
+ "graded_at": "2026-12-15T03:34:25Z",
  "games": [
   {
    "game_id": "2026_14_MIN_NE",
