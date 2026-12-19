@@ -15,11 +15,11 @@
   "stake": "flat 1 unit at -110"
  },
  "model_version": "selection-194baebd",
- "graded_at": "2026-12-19T13:13:45Z",
+ "graded_at": "2026-12-19T19:05:59Z",
  "games": [
   {
    "game_id": "2026_15_SF_LAC",
-   "status": "final",
+   "status": "locked",
    "kickoff_et": "2026-12-17 20:15",
    "away_team": "SF",
    "home_team": "LAC",
@@ -60,9 +60,9 @@
    "weather_source": "indoor",
    "odds_source": "the-odds-api",
    "priced_at": "2026-12-17T19:43:35Z",
-   "home_score": 21.0,
-   "away_score": 31.0,
-   "final": true,
+   "home_score": null,
+   "away_score": null,
+   "final": false,
    "spread_grade": null,
    "total_grade": null,
    "spread_units": null,
