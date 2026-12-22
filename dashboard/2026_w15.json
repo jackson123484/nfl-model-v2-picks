@@ -1,21 +1,14 @@
 {
  "season": 2026,
  "week": 15,
- "priced_at": "2026-12-21T16:50:59Z",
+ "priced_at": "2026-12-17T19:43:35Z",
  "odds": {
-  "pulled_at": "2026-12-21T16:51:07Z",
   "source": "the-odds-api",
-  "requests_remaining": "422",
-  "requests_used": "78",
-  "saved_to": "data/live/odds/20261221T165107Z.json.gz"
+  "pulled_at": "2026-12-17T19:43:43Z"
  },
- "rules": {
-  "spread": "independent model, bet if |edge| > 4.5 pts",
-  "total": "anchored model, bet if |edge| > 2.5 pts",
-  "stake": "flat 1 unit at -110"
- },
+ "rules": {},
  "model_version": "selection-194baebd",
- "graded_at": "2026-12-21T16:51:08Z",
+ "graded_at": "2026-12-22T01:22:52Z",
  "games": [
   {
    "game_id": "2026_15_SF_LAC",
