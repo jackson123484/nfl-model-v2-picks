@@ -8,7 +8,7 @@
  },
  "rules": {},
  "model_version": "selection-194baebd",
- "graded_at": "2026-12-29T02:23:50Z",
+ "graded_at": "2026-12-29T15:46:02Z",
  "games": [
   {
    "game_id": "2026_16_HOU_PHI",
@@ -777,7 +777,7 @@
   },
   {
    "game_id": "2026_16_NYG_DET",
-   "status": "open",
+   "status": "final",
    "kickoff_et": "2026-12-28 20:15",
    "away_team": "NYG",
    "home_team": "DET",
@@ -818,9 +818,9 @@
    "weather_source": "indoor",
    "odds_source": "the-odds-api",
    "priced_at": "2026-12-28T17:44:09Z",
-   "home_score": null,
-   "away_score": null,
-   "final": false,
+   "home_score": 17.0,
+   "away_score": 10.0,
+   "final": true,
    "spread_grade": null,
    "total_grade": null,
    "spread_units": null,
