@@ -1,21 +1,14 @@
 {
  "season": 2026,
  "week": 16,
- "priced_at": "2026-12-28T17:44:09Z",
+ "priced_at": "2026-12-24T20:38:01Z",
  "odds": {
-  "pulled_at": "2026-12-28T17:44:16Z",
   "source": "the-odds-api",
-  "requests_remaining": "382",
-  "requests_used": "118",
-  "saved_to": "data/live/odds/20261228T174416Z.json.gz"
+  "pulled_at": "2026-12-24T20:38:08Z"
  },
- "rules": {
-  "spread": "independent model, bet if |edge| > 4.5 pts",
-  "total": "anchored model, bet if |edge| > 2.5 pts",
-  "stake": "flat 1 unit at -110"
- },
+ "rules": {},
  "model_version": "selection-194baebd",
- "graded_at": "2026-12-28T17:44:17Z",
+ "graded_at": "2026-12-29T02:23:50Z",
  "games": [
   {
    "game_id": "2026_16_HOU_PHI",
